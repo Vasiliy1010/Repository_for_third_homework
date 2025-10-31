@@ -1,3 +1,10 @@
 <resources>
     <string name="app_name">My Application</string>
+    <string name="enter_color">Enter Color</string>
+    <string name="generate_color">Generate Color</string>
+    <string name="openActivityB">Open ActivityB</string>
+    <string name="activityb">ActivityB</string>
+    <string name="openActivityC">Open ActivityC</string>
+    <string name="activityc">ActivityC</string>
+    <string name="openMainActivity">Open MainActivity</string>
 </resources>
